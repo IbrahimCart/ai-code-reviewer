@@ -7,3 +7,6 @@ dependencies = []
 
 [project.scripts]
 ai-review = "reviewer.cli:main"
+
+[tool.setuptools]
+packages = ["reviewer"]
